@@ -6,6 +6,7 @@
   "medios": [
     "piezas/024-story-sabado.jpg"
   ],
-  "estado": "pendiente",
-  "media_id_publicado": null
+  "estado": "publicado",
+  "media_id_publicado": "18096058076285121",
+  "publicado_utc": "2026-11-28T18:52:54Z"
 }
