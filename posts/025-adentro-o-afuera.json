@@ -6,6 +6,7 @@
   "medios": [
     "piezas/025-adentro-o-afuera.jpg"
   ],
-  "estado": "pendiente",
-  "media_id_publicado": null
+  "estado": "publicado",
+  "media_id_publicado": "18125391827470362",
+  "publicado_utc": "2026-12-02T08:51:28Z"
 }
