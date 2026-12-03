@@ -1,0 +1,19 @@
+{
+  "titulo": "Marcar al cortador: entre él y el disco, cuerpo de costado",
+  "cancha": {"ancho": 18, "largo": 20},
+  "conos": [[2, 18], [16, 18]],
+  "jugadores": {
+    "L": {"equipo": "ataque", "pos": [9, 3], "label": "L"},
+    "C": {"equipo": "ataque", "pos": [5, 9], "label": "C"},
+    "D": {"equipo": "defensa", "pos": [5.9, 8.2], "label": "D"}
+  },
+  "disco": {"en": "L"},
+  "intro": "D se para entre C y el disco, un paso corrido hacia el lado profundo",
+  "pasos": [
+    {"dur": 1.4, "texto": "C amaga hacia el fondo. D lo sigue de costado, sin darle la espalda al disco", "mover": {"C": [4, 13.5], "D": [4.9, 12.7]}},
+    {"dur": 1.4, "texto": "C frena y vuelve en V hacia el disco. D frena con él y mantiene la distancia", "mover": {"C": [10, 7.5], "D": [9.2, 8.2]}},
+    {"dur": 1.6, "texto": "L no tiene pase limpio: D cubre la línea del disco", "mover": {"L": [8.6, 3.3]}}
+  ],
+  "cierre": "Si el pase no sale en 5 segundos o D toca el disco, gana la defensa",
+  "resumen": "Defensor entre cortador y disco, corrido al lado profundo, cuerpo de costado y sin contacto"
+}

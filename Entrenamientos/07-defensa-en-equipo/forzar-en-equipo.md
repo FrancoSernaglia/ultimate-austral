@@ -8,7 +8,7 @@ discos: 1
 conos: 4
 duracion: 15 min
 intensidad: alta
-animacion: no
+animacion: forzar-en-equipo.json
 fuente: propia
 ---
 

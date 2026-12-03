@@ -8,7 +8,7 @@ discos: 3
 conos: 2
 duracion: 10-15 min
 intensidad: alta
-animacion: no
+animacion: marcar-al-cortador.json
 fuente: propia
 ---
 

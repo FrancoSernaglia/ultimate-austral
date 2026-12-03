@@ -1,0 +1,23 @@
+{
+  "titulo": "Forzar en equipo: la marca tapa un lado y todos acompañan",
+  "cancha": {"ancho": 20, "largo": 26},
+  "conos": [[2, 22], [18, 22]],
+  "jugadores": {
+    "L": {"equipo": "ataque", "pos": [10, 6], "label": "L"},
+    "A": {"equipo": "ataque", "pos": [4, 13], "label": "A"},
+    "B": {"equipo": "ataque", "pos": [15.5, 12], "label": "B"},
+    "M": {"equipo": "defensa", "pos": [10, 7.6], "label": "M"},
+    "DA": {"equipo": "defensa", "pos": [3.2, 13.8], "label": "DA"},
+    "DB": {"equipo": "defensa", "pos": [14.6, 12.8], "label": "DB"}
+  },
+  "disco": {"en": "L"},
+  "intro": "Gritan forehand: M tapa el backhand y todos cierran el lado de la fuerza",
+  "pasos": [
+    {"dur": 1.4, "texto": "M se corre al backhand de L y cuenta en voz alta", "mover": {"M": [9.2, 7.5]}},
+    {"dur": 1.4, "texto": "DB se para en el lado forzado de B. DA cede el lado difícil", "mover": {"DB": [16.4, 12.6], "DA": [4.9, 14.2]}},
+    {"dur": 1.6, "texto": "L solo puede tirar forehand hacia donde espera DB", "mover": {"B": [16.8, 14]}, "pase": {"a": "B", "inicio": 0.35, "curva": -0.8}},
+    {"dur": 1.2, "texto": "DB llega primero al disco: turnover", "mover": {"DB": [16.6, 13.6]}}
+  ],
+  "cierre": "Todos hablan el mismo idioma: el lado forzado se grita antes del pull",
+  "resumen": "Marca tapa un lado, los defensores de cortadores cierran el lado de la fuerza"
+}
