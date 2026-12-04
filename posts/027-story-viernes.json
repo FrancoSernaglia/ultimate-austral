@@ -6,6 +6,7 @@
   "medios": [
     "piezas/027-story-viernes.jpg"
   ],
-  "estado": "pendiente",
-  "media_id_publicado": null
+  "estado": "publicado",
+  "media_id_publicado": "17955809481301903",
+  "publicado_utc": "2026-12-04T16:55:51Z"
 }
