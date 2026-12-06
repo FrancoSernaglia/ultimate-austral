@@ -25,7 +25,7 @@ Usos: `reel`, `story`, `feed`, `carrusel`. Tramos en segundos (`desde-hasta`) de
 - **Evitar:** `12-20` (paneo movido, se ve una mochila); `30-35` (jugadores muy chicos en cuadro).
 - **Usos:** reel de invitación ("esto pasa los viernes"), story del viernes.
 - **Listas:** atardecer-pases.mp4 (tramos 36-46 y 0-4, sin audio).
-- **Usado:** programado para 12/11/2026 (015-tu-lugar-en-la-cancha, reel).
+- **Usado:** programado para 12/11/2026 (015-tu-lugar-en-la-cancha, reel) y 10/12/2026 (029-reel-primer-viernes, reel).
 
 ### 20261023_184612.mp4
 - **Tipo:** video vertical 720x1280, 51.3 s, con audio ambiente. Importado el 25/10/2026.

@@ -31,3 +31,7 @@ Una línea por pieza: fecha de publicación (ART) · id · formato · tema · fo
 - 2026-12-03 19:00 · 026-probalo-sin-experiencia · imagen · invitar: mixto, mujeres explícito, sin experiencia, gratis, viernes 17 y sábado 16 hs (sin reel: todos los clips propios se usaron en las últimas 4 semanas) · unsplash-wYXFQ4XOTZY-atrapada-estadio
 - 2026-12-04 10:00 · 027-story-viernes · story · hoy entrenamos 17 hs · pexels-20836271-corriendo
 - (sin story del sábado 5/12: práctica a confirmar por fin de semana largo)
+- 2026-12-08 19:00 · 028-perder-el-disco · imagen · enseñar: 5 formas de perder el disco sin que te lo saquen (stall-out, handover, deflection, self-catch, ayuda física; WFDF 13.2) · pexels-17119328-salto-estadio
+- 2026-12-10 19:00 · 029-reel-primer-viernes · reel 10 s · invitar: mixto, mujeres explícito, sin experiencia, gratis, viernes 17 y sábado 16 hs · propias/listas/atardecer-pases.mp4 (tramos 7-10 y 0-7; repetido de 015, único clip con 4 semanas cumplidas el 10/12)
+- 2026-12-11 10:00 · 030-story-viernes · story · hoy entrenamos 17 hs · banco-cc/commons-tucson-491411732 (atribución en la imagen; el banco de stock estaba usado en el último mes y pexels-20836272 muestra camisetas con nombres de colegio y menores)
+- 2026-12-12 10:00 · 031-story-sabado · story · hoy hay práctica 16 hs · banco-cc/commons-salto-vertical (atribución en la imagen; repetida de 013, hace más de un mes)
