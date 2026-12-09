@@ -6,6 +6,7 @@
   "medios": [
     "piezas/028-perder-el-disco.jpg"
   ],
-  "estado": "pendiente",
-  "media_id_publicado": null
+  "estado": "publicado",
+  "media_id_publicado": "18113941622461608",
+  "publicado_utc": "2026-12-09T05:36:57Z"
 }
