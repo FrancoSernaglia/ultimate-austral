@@ -36,7 +36,7 @@ Usos: `reel`, `story`, `feed`, `carrusel`. Tramos en segundos (`desde-hasta`) de
 - **Evitar:** `47-51` (primer plano de una cara mirando a cámara).
 - **Usos:** reel "tu primer pase" (primera persona, habla a quien nunca jugó), story.
 - **Listas:** primera-persona-pase.mp4 (tramos 13-19 y 36-41, sin audio).
-- **Usado:** programado para 19/11/2026 (019-tu-primer-pase, reel).
+- **Usado:** programado para 19/11/2026 (019-tu-primer-pase, reel) y 17/12/2026 (033-reel-tu-primer-pase, reel).
 
 ### 20261024_183914.jpg
 - **Tipo:** foto vertical 3000x4000 (con EXIF girado). Importada el 25/10/2026.

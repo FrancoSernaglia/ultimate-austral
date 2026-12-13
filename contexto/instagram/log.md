@@ -35,3 +35,6 @@ Una línea por pieza: fecha de publicación (ART) · id · formato · tema · fo
 - 2026-12-10 19:00 · 029-reel-primer-viernes · reel 10 s · invitar: mixto, mujeres explícito, sin experiencia, gratis, viernes 17 y sábado 16 hs · propias/listas/atardecer-pases.mp4 (tramos 7-10 y 0-7; repetido de 015, único clip con 4 semanas cumplidas el 10/12)
 - 2026-12-11 10:00 · 030-story-viernes · story · hoy entrenamos 17 hs · banco-cc/commons-tucson-491411732 (atribución en la imagen; el banco de stock estaba usado en el último mes y pexels-20836272 muestra camisetas con nombres de colegio y menores)
 - 2026-12-12 10:00 · 031-story-sabado · story · hoy hay práctica 16 hs · banco-cc/commons-salto-vertical (atribución en la imagen; repetida de 013, hace más de un mes)
+- 2026-12-15 19:00 · 032-se-juega-a-15 · imagen · enseñar: cómo se gana un partido (a 15, entretiempo a 8, quien mete gol defiende y tira el pull, time cap de 100 min; WFDF sección 4) · banco-cc/commons-worldgames-usa-aus-01 (atribución en caption; stock usado en el último mes)
+- 2026-12-17 19:00 · 033-reel-tu-primer-pase · reel 11 s · invitar: mixto, mujeres explícito, sin experiencia, gratis, viernes 17 y sábados 16 hs · propias/listas/primera-persona-pase.mp4 (completo; repetido de 019, hace 4 semanas)
+- (sin stories del viernes 18/12 ni sábado 19/12: prácticas a confirmar por cercanía de fiestas)
