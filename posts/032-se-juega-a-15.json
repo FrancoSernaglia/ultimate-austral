@@ -6,6 +6,8 @@
   "medios": [
     "piezas/032-se-juega-a-15.jpg"
   ],
-  "estado": "pendiente",
-  "media_id_publicado": null
+  "estado": "error",
+  "media_id_publicado": null,
+  "creation_id": "18139767559806505",
+  "error": "HTTP 400 de la API: Media ID is not available (code=9007, subcode=2207027)"
 }
