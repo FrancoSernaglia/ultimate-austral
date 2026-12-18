@@ -6,6 +6,7 @@
   "medios": [
     "piezas/033-reel-tu-primer-pase.mp4"
   ],
-  "estado": "pendiente",
-  "media_id_publicado": null
+  "estado": "error",
+  "media_id_publicado": null,
+  "error": "HTTP 401 de la API: Error validating access token: Session has expired on Thursday, 17-Dec-26 11:42:30 PST. The current time is Thursday, 17-Dec-26 17:25:35 PST. (code=190, subcode=0)"
 }
